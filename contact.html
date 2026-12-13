@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCADE - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">T</span>
+        <span>Toloshop</span>
+      </a>
+      <nav class="nav">
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="onsale.html" class="nav-link">On Sale</a>
+        <a href="contact.html" class="nav-link active">Contact Us</a>
+        <a href="register.html" class="nav-link login-link">
+          <span>👤</span>
+          <span>Log In</span>
+        </a>
+        <label for="cart-toggle" class="cart-link">
+          <span>🛒</span>
+          <span class="cart-badge">1</span>
+        </label>
+      </nav>
+    </header>
+
+    <section class="contact-section">
+    <h1 class="main-heading">NEED A HAND?</h1>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>Toloshop@Gmail.com<</p>
+            <p>+995 11 1 11 11 11</p>
+            <p>15 Shota Rustaveli Ave<br />Tbilisi, 0108, Georgia</p>
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d23831.334980771244!2d44.7945213!3d41.7007302!3m2!1i1024!2i768!4f13.1!2m1!1sShota%2015%20rustaveli%20tbilisi%200108%20georgia!5e0!3m2!1sen!2sge!4v1797103125290!5m2!1sen!2sge" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="first-name">First name *</label>
+                    <input type="text" id="first-name" required>
+                </div>
+                <div class="input-group">
+                    <label for="last-name">Last name *</label>
+                    <input type="text" id="last-name" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Leave us a message</label>
+                <input type="text" id="message" class="message-input">
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+    </section>
+
+    <section class="faq-section">
+    <h2 class="faq-main-title">Frequently Asked Question</h2>
+    
+    <div class="faq-top-bar">
+        <h3>Frequently asked questions</h3>
+        <div class="search-box">
+            <input type="text" placeholder="Looking for something?" class="faq-search">
+            <span>🔍</span>
+        </div>
+    </div>
+
+    <input type="radio" name="faq-tab" id="tab-general" class="logic-radio" checked>
+    <input type="radio" name="faq-tab" id="tab-setup" class="logic-radio">
+
+    <div class="faq-tabs">
+        <label for="tab-general" class="tab label-general">General</label>
+        <label for="tab-setup" class="tab label-setup">Setting up FAQs</label>
+    </div>
+
+    <div class="faq-list" id="general-list">
+        <div class="faq-card">
+            <input type="radio" name="general-q" id="g-q1" class="logic-radio" checked>
+            <label for="g-q1" class="faq-question">
+                <span>What is an FAQ section?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    An FAQ section can be used to quickly answer common questions about your business like "Where do you ship to?", "What are your opening hours?", or "How can I book a service?".
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-card">
+            <input type="radio" name="general-q" id="g-q2" class="logic-radio">
+            <label for="g-q2" class="faq-question">
+                <span>Why do FAQs matter?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    FAQs are a great way to help site visitors find quick answers to common questions about your business and create a better navigation experience.
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-card">
+            <input type="radio" name="general-q" id="g-q3" class="logic-radio">
+            <label for="g-q3" class="faq-question">
+                <span>Where can I add my FAQs?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    FAQs can be added to any page on your site or to your Wix mobile app, giving access to members on the go.
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-list" id="setup-list">
+        <div class="faq-card">
+            <input type="radio" name="setup-q" id="s-q1" class="logic-radio" checked>
+            <label for="s-q1" class="faq-question">
+                <span>How do I add a new question & answer?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    To add a new FAQ follow these steps:<br>
+                    1. Manage FAQs from your site dashboard or in the Editor<br>
+                    2. Add a new question & answer<br>
+                    3. Assign your FAQ to a category<br>
+                    4. Save and publish.<br><br>
+                    You can always come back and edit your FAQs.
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-card">
+            <input type="radio" name="setup-q" id="s-q2" class="logic-radio">
+            <label for="s-q2" class="faq-question">
+                <span>Can I insert an image, video, or GIF in my FAQ?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    Yes. To add media follow these steps:<br>
+                    1. Manage FAQs from your site dashboard or in the Editor<br>
+                    2. Create a new FAQ or edit an existing one<br>
+                    3. From the answer text box click on the video, image or GIF icon<br>
+                    4. Add media from your library and save.
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-card">
+            <input type="radio" name="setup-q" id="s-q3" class="logic-radio">
+            <label for="s-q3" class="faq-question">
+                <span>How do I edit or remove the 'Frequently Asked Questions' title?</span>
+                <span class="arrow">v</span>
+            </label>
+            <div class="faq-body">
+                <p class="faq-answer">
+                    You can edit the title from the FAQ 'Settings' tab in the Editor.<br>
+                    To remove the title from your mobile app go to the 'Site & App' tab in your Owner's app and customize.
+                </p>
+                <div class="faq-socials">
+                    <a href="#">f</a>
+                    <a href="#">X</a>
+                    <a href="#">in</a>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+
+    <footer id="contact" class="footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="scroll-top-btn" title="ზევით დაბრუნება">
+              <img src="images/Toloshop Logo.jpg" alt="Toloshop Logo" />
+            </a>
+            <div class="footer-logo-icon">T</div>
+            <span class="footer-logo-text">Toloshop</span>
+          </div>
+
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#">Games</a></li>
+              <li><a href="#">Consoles</a></li>
+              <li><a href="#">Controllers</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Store</h4>
+            <p>15 Shota Rustaveli Ave<br />Tbilisi, 0108, Georgia</p>
+            <p>Mon - Fri: 10am - 8pm</p>
+            <p>Toloshop@Gmail.com</p>
+            <p>+995 11 1 11 11 11</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Policy</h4>
+            <ul>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="footer-bottom">
+          <div class="payment-block">
+            <h4>Payment Methods</h4>
+            <div class="payment-icons">
+              <div class="pay-box">
+                <img src="images/VISA CARD.png" alt="VISA" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Mastercard CARD.jpg" alt="Mastercard" />
+              </div>
+              <div class="pay-box">
+                <img src="images/AMEX CARD.jpg" alt="AMEX" />
+              </div>
+              <div class="pay-box">
+                <img src="images/JCB CARD.jpg" alt="JCB" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DISCOVER CARD.jpg" alt="DISCOVER" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Unionpay CARD.jpg" alt="UnionPay" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DINERS CARD.jpg" alt="Diners" />
+              </div>
+              <div class="pay-box">
+                <img src="images/PAYPAL CARD.jpg" alt="PayPal" />
+              </div>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <h4>Join the Community</h4>
+            <div class="social-icons">
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/FACEBOOK TRANSPARENT.jpg" alt="Facebook" />
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/INSTAGRAM TRANSPARENT.jpg" alt="Instagram" />
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/YOUTUBE TRANSPARENT.jpg" alt="YouTube" />
+              </a>
+              <a
+                href="https://tiktok.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/TIKTOK TRANSPARENT.jpg" alt="TikTok" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="ai-chat-widget">
+  <input type="checkbox" id="ai-chat-toggle" class="ai-chat-checkbox" />
+
+  <label for="ai-chat-toggle" class="ai-chat-launcher">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+      <path
+        d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"
+      />
+      <circle cx="8" cy="10" r="1.5" />
+      <circle cx="12" cy="10" r="1.5" />
+      <circle cx="16" cy="10" r="1.5" />
+    </svg>
+  </label>
+
+  <div class="ai-chat-window">
+    <div class="ai-chat-header">
+      <div class="ai-chat-title">
+        <div class="ai-avatar">
+          T
+          <span class="ai-dot"></span>
+        </div>
+        <div>
+          <strong>TOLOSHOP</strong>
+          <small>We'll reply as soon as we can</small>
+        </div>
+      </div>
+      <label for="ai-chat-toggle" class="ai-chat-close" title="Close">✕</label>
+    </div>
+
+    <div class="ai-chat-body">
+      <div class="ai-msg bot">
+        Hey there, please leave your details so we can contact you even if you are no longer on the site.
+      </div>
+
+      <form class="ai-lead-form">
+        <div class="ai-field">
+          <input type="text" placeholder="Name" required />
+          <span class="ai-info-icon">!</span>
+        </div>
+
+        <div class="ai-field">
+          <input type="email" placeholder="Email" required />
+          <span class="ai-info-icon">!</span>
+        </div>
+
+        <button type="submit" class="ai-lead-submit">Submit</button>
+      </form>
+    </div>
+
+    <form class="ai-chat-footer">
+      <input
+        type="text"
+        class="ai-text-input"
+        placeholder="Type your message..."
+        required
+      />
+
+      <div class="ai-left-tools">
+        <details class="ai-emoji-picker">
+          <summary class="ai-tool-btn" title="Emojis">😊</summary>
+          <div class="ai-emoji-box">
+            <span>😀</span><span>😂</span><span>😍</span><span>🎮</span>
+            <span>🔥</span><span>👍</span><span>💜</span><span>🎉</span>
+          </div>
+        </details>
+
+        <label class="ai-tool-btn" title="Attach file">
+          <input type="file" hidden />
+          📎
+        </label>
+      </div>
+    </form>
+  </div>
+</div>
+</body>
+</html>

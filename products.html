@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toloshop - All Products</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">T</span>
+        <span>Toloshop</span>
+      </a>
+      <nav class="nav">
+        <a href="products.html" class="nav-link active">Products</a>
+        <a href="onsale.html" class="nav-link">On Sale</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="register.html" class="nav-link login-link">
+          <span>👤</span>
+          <span>Log In</span>
+        </a>
+        <a href="cart.html" class="cart-link">
+          <span>🛒</span>
+          <span class="cart-badge">1</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="products-page">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>&gt;</span>
+        <span>All Products</span>
+      </div>
+
+      <div class="products-layout">
+        <aside class="sidebar">
+          <div class="filter-group">
+            <h2>Browse by</h2>
+            <ul class="category-list">
+              <li><a href="#" class="active">All Products</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Best Sellers</a></li>
+              <li><a href="#">Consoles</a></li>
+              <li><a href="#">Controllers</a></li>
+              <li><a href="#">Games</a></li>
+              <li><a href="onsale.html">On Sale</a></li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <h2>Filter by</h2>
+            <div class="price-filter">
+              <div class="price-header">
+                <span>Price</span>
+                <span>—</span>
+              </div>
+              <input type="range" min="24" max="1500" value="1500" class="price-slider" />
+              <div class="price-values">
+                <span>$24</span>
+                <span>$1,500</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="products-content">
+          <h1 class="page-title">All Products</h1>
+
+          <div class="products-toolbar">
+            <span class="product-count">26 products</span>
+            <div class="sort-box">
+              <label for="sort">Sort by:</label>
+              <select id="sort">
+                <option value="recommended">Recommended</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price (low to high)</option>
+                <option value="price-high">Price (high to low)</option>
+                <option value="name-az">Name A-Z</option>
+                <option value="name-za">Name Z-A</option>
+              </select>
+            </div>
+          </div>
+
+          <input type="checkbox" id="load-more-toggle" hidden />
+
+          <div class="products-container">
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/XBOX SERIES X.jpg" alt="XBOX SERIES X" />
+              </div>
+              <h3>XBOX SERIES X</h3>
+              <p class="price"><del>$1.299.99</del> <span>$1.049.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/PS5 PRO.jpg" alt="PLAYSTATION 5 PRO" />
+              </div>
+              <h3>Playstation 5 Pro</h3>
+              <p class="price"><span>$1.500.000</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Ozeino Gaming Headset.png" alt="Ozeino Headset For Gaming" />
+              </div>
+              <h3>Ozeino Gaming Headset</h3>
+              <p class="price"><del>$99.99</del> <span>$79.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Zelotes T90 Gaming Mouse.jpg" alt="Gaming Mouse T-90" />
+              </div>
+              <h3>Zelotes T90 Black X Red Edition Gaming Mouse</h3>
+              <p class="price"><span>$34.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Havit Gaming Chair.png" alt="Havit American Gaming Chair" />
+              </div>
+              <h3>Havit Gaming Chair</h3>
+              <p class="price"><span>$149.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Redragon KS82-B Wired Mechanical Gaming Keyboard.jpg" alt="Gaming Keyboard Redragon" />
+              </div>
+              <h3>Redragon KS82-B Wired Mechanical Gaming Keyboard</h3>
+              <p class="price"><del>$129.99</del> <span>$116.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Corsair K65 Plus Wireless Mechanical Gaming Keyboard.jpg" alt="X-2 Wireless Mouse" />
+              </div>
+              <h3>Corsair K65 Plus Wireless Mechanical Gaming Keyboard</h3>
+              <p class="price"><span>$79.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Acer OMW950 Wired Gaming Mouse.jpg" alt="Acer OMW950 Economic Mouse" />
+              </div>
+              <h3>Acer OMW950 Wired Gaming Mouse</h3>
+              <p class="price"><span>$39.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/2E Gaming Keyboard.jpg" alt="2E GAMING KEYBOARD NEW" />
+              </div>
+              <h3>2E Gaming Keyboard</h3>
+              <p class="price"><del>$49.99</del> <span>$44.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Logitech G29 Driving Force Racing Wheel.jpg" alt="LOGITECH G29 Gaming wheel" />
+              </div>
+              <h3>Logitech G29 Driving Force Racing Wheel</h3>
+              <p class="price"><span>$299.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Logitech G923 Driving Force.jpg" alt="Logitech G29 Gaming Wheel" />
+              </div>
+              <h3>Logitech G923 Driving Force</h3>
+              <p class="price"><del>$329.99</del> <span>$259.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/CLOUD III.jpg" alt="CLOUD III GAMING HEADSET" />
+              </div>
+              <h3>CLOUD III Gaming Headset</h3>
+              <p class="price"><del>$69.99</del> <span>$56.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Logitech Driving Force Shifter.jpg" alt="Logitech Driving Shifter Add-on" />
+              </div>
+              <h3>Logitech Driving Force Shifter</h3>
+              <p class="price"><span>$49.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Maxwell 2 ANC Gaming Headset.jpg" alt="Maxwell 2 ANC GAMING HEADSET" />
+              </div>
+              <h3>Maxwell 2 ANC Gaming Headset</h3>
+              <p class="price"><span>$89.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/TRUST GXT 704 GAMING CHAIR.png" alt="TRUST GXT 704 GAMING CHAIR" />
+              </div>
+              <h3>TRUST GXT 704 GAMING CHAIR/h3>
+              <p class="price"><span>$459.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/SONY Playstation 5 Slim.jpg" alt="PS5 Slim" />
+              </div>
+              <h3>Playstation 5 Slim</h3>
+              <p class="price"><span>$999.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Zelotes T-80 Wired Gaming Mouse.jpg" alt="Zelotes T-80 Wired Gaming Mouse" />
+              </div>
+              <h3>Zelotes T-80 Wired Gaming Mouse/h3>
+              <p class="price"><span>$49.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/PS5 DUALSENSE WIRELESS CONTROLLER.jpg" alt="Ps5 Gaming Gamepad" />
+              </div>
+              <h3>PS5 Dualsense Controller</h3>
+              <p class="price"><del>$199.99</del> <span>$129.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/PS5 Controller GTA VI Edition.jpg" alt="GTA 6 PS5 CONTROLLER" />
+              </div>
+              <h3>PS5 Controller GTA VI Edition</h3>
+              <p class="price"><span>$179.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/PS4 DualSense Wireless Controller Gran Turismo® Limited Edition.jpg" alt="PS4 DualSense Wireless Controller Gran Turismo® Limited Edition" />
+              </div>
+              <h3>PS4 DualSense Wireless Controller Gran Turismo® Limited Edition</h3>
+              <p class="price"><span>$159.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Arc raiders Product.jpg" alt="Arc Raiders" />
+              </div>
+              <h3>Arc Raiders</h3>
+              <p class="price"><del>$39.99</del> <span>$35.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Cod Mw4 Product.jpg" alt="CALL OF DUTY MW4 " />
+              </div>
+              <h3>Call Of Duty: Modern Warfare 4 (2026)</h3>
+              <p class="price"><del>$79.99</del> <span>$49.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Resident evil Requiem Product.jpg" alt="Resident evil Requiem" />
+              </div>
+              <h3>Resident Evil: Requiem</h3>
+              <p class="price"><span>$89.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/GTA VI Product.jpg" alt="Grand Theft Auto 6" />
+              </div>
+              <h3>GTA VI</h3>
+              <p class="price"><del>$99.99</del> <span>$84.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Red dead redemption 2 Product.jpg" alt="RED DEAD REDEMPTION 2 VIDEOGAME" />
+              </div>
+              <h3>Red Dead Redemption 2</h3>
+              <p class="price"><span>$49.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <div class="product-img">
+                <img src="images/Ghost of Tsushima Product.jpg" alt="Ghost of tsushima videogame" />
+              </div>
+              <h3>Ghost of tsushima</h3>
+              <p class="price"><span>$59.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+          </div>
+
+          <div class="load-more-wrapper">
+            <label for="load-more-toggle" class="load-more-btn">Load More...</label>
+          </div>
+
+        </section>
+      </div>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="scroll-top-btn" title="ზევით დაბრუნება">
+              <img src="images/Toloshop Logo.jpg" alt="Toloshop Logo" />
+            </a>
+            <div class="footer-logo-icon">T</div>
+            <span class="footer-logo-text">Toloshop</span>
+          </div>
+
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#">Games</a></li>
+              <li><a href="#">Consoles</a></li>
+              <li><a href="#">Controllers</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Store</h4>
+            <p>15 Shota Rustaveli Ave<br />Tbilisi, 0108, Georgia</p>
+            <p>Mon - Fri: 10am - 8pm</p>
+            <p>Toloshop@Gmail.com</p>
+            <p>+995 11 1 11 11 11</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Policy</h4>
+            <ul>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="footer-bottom">
+          <div class="payment-block">
+            <h4>Payment Methods</h4>
+            <div class="payment-icons">
+              <div class="pay-box">
+                <img src="images/VISA CARD.png" alt="VISA" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Mastercard CARD.jpg" alt="Mastercard" />
+              </div>
+              <div class="pay-box">
+                <img src="images/AMEX CARD.jpg" alt="AMEX" />
+              </div>
+              <div class="pay-box">
+                <img src="images/JCB CARD.jpg" alt="JCB" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DISCOVER CARD.jpg" alt="DISCOVER" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Unionpay CARD.jpg" alt="UnionPay" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DINERS CARD.jpg" alt="Diners" />
+              </div>
+              <div class="pay-box">
+                <img src="images/PAYPAL CARD.jpg" alt="PayPal" />
+              </div>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <h4>Join the Community</h4>
+            <div class="social-icons">
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/FACEBOOK TRANSPARENT.jpg" alt="Facebook" />
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/INSTAGRAM TRANSPARENT.jpg" alt="Instagram" />
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/YOUTUBE TRANSPARENT.jpg" alt="YouTube" />
+              </a>
+              <a
+                href="https://tiktok.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/TIKTOK TRANSPARENT.jpg" alt="TikTok" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="ai-chat-widget">
+      <input type="checkbox" id="ai-chat-toggle" class="ai-chat-checkbox" />
+
+      <label for="ai-chat-toggle" class="ai-chat-launcher">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+          <path
+            d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"
+          />
+          <circle cx="8" cy="10" r="1.5" />
+          <circle cx="12" cy="10" r="1.5" />
+          <circle cx="16" cy="10" r="1.5" />
+        </svg>
+      </label>
+
+      <div class="ai-chat-window">
+        <div class="ai-chat-header">
+          <div class="ai-chat-title">
+            <span class="ai-dot"></span>
+            <div>
+              <strong>Toloshop AI Assistant</strong>
+              <small>Online</small>
+            </div>
+          </div>
+          <label for="ai-chat-toggle" class="ai-chat-close" title="Close"
+            >✕</label
+          >
+        </div>
+
+        <div class="ai-chat-body">
+          <div class="ai-chat-time">Today, 19:44</div>
+
+          <div class="ai-msg bot">გამარჯობა! რით შემიძლია დაგეხმარო?</div>
+        </div>
+
+        <form class="ai-chat-footer">
+          <div class="ai-input-row">
+            <input
+              type="text"
+              class="ai-text-input"
+              placeholder="Write your message..."
+              required
+            />
+          </div>
+
+          <div class="ai-chat-tools">
+            <div class="ai-left-tools">
+              <label class="ai-tool-btn" title="Attach file">
+                <input type="file" hidden />
+                📎
+              </label>
+
+              <details class="ai-emoji-picker">
+                <summary class="ai-tool-btn" title="Emojis">😊</summary>
+                <div class="ai-emoji-box">
+                  <span>😀</span><span>😂</span><span>😍</span><span>🎮</span>
+                  <span>🔥</span><span>👍</span><span>💜</span><span>🎉</span>
+                </div>
+              </details>
+            </div>
+
+            <button type="submit" class="ai-send-btn" title="Send">➤</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

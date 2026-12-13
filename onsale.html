@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toloshop - All Products</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">T</span>
+        <span>Toloshop</span>
+      </a>
+      <nav class="nav">
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="onsale.html" class="nav-link active">On Sale</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="register.html" class="nav-link login-link">
+          <span>👤</span>
+          <span>Log In</span>
+        </a>
+        <a href="cart.html" class="cart-link">
+          <span>🛒</span>
+          <span class="cart-badge">1</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="products-page">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>&gt;</span>
+        <span>Onsale</span>
+      </div>
+
+      <div class="products-layout">
+        <aside class="sidebar">
+          <div class="filter-group">
+            <h2>Browse by</h2>
+            <ul class="category-list">
+              <li><a href="#">All Products</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Best Sellers</a></li>
+              <li><a href="#">Consoles</a></li>
+              <li><a href="#">Controllers</a></li>
+              <li><a href="#">Games</a></li>
+              <li><a href="#" class="active">On Sale</a></li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <h2>Filter by</h2>
+            <div class="price-filter">
+              <div class="price-header">
+                <span>Price</span>
+                <span>—</span>
+              </div>
+              <input type="range" min="24" max="1500" value="1500" class="price-slider" />
+              <div class="price-values">
+                <span>$24</span>
+                <span>$1,500</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="products-content">
+          <h1 class="page-title">On Sale</h1>
+
+          <div class="products-toolbar">
+            <span class="product-count">10 products</span>
+            <div class="sort-box">
+              <label for="sort">Sort by:</label>
+              <select id="sort">
+                <option value="recommended">Recommended</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price (low to high)</option>
+                <option value="price-high">Price (high to low)</option>
+                <option value="name-az">Name A-Z</option>
+                <option value="name-za">Name Z-A</option>
+              </select>
+            </div>
+          </div>
+
+          <input type="checkbox" id="load-more-toggle" hidden />
+
+          <div class="products-container">
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/XBOX SERIES X.jpg" alt="XBOX SERIES X" />
+              </div>
+              <h3>XBOX SERIES X</h3>
+              <p class="price"><del>$1.299.99</del> <span>$1.049.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Ozeino Gaming Headset.png" alt="Ozeino Headset For Gaming" />
+              </div>
+              <h3>Ozeino Gaming Headset</h3>
+              <p class="price"><del>$99.99</del> <span>$79.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Redragon KS82-B Wired Mechanical Gaming Keyboard.jpg" alt="Gaming Keyboard Redragon" />
+              </div>
+              <h3>Redragon KS82-B Wired Mechanical Gaming Keyboard</h3>
+              <p class="price"><del>$129.99</del> <span>$116.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/2E Gaming Keyboard.jpg" alt="2E GAMING KEYBOARD NEW" />
+              </div>
+              <h3>2E Gaming Keyboard</h3>
+              <p class="price"><del>$49.99</del> <span>$44.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Logitech G923 Driving Force.jpg" alt="Logitech G29 Gaming Wheel" />
+              </div>
+              <h3>Logitech G923 Driving Force</h3>
+              <p class="price"><del>$329.99</del> <span>$259.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/CLOUD III.jpg" alt="CLOUD III GAMING HEADSET" />
+              </div>
+              <h3>CLOUD III Gaming Headset</h3>
+              <p class="price"><del>$69.99</del> <span>$56.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/PS5 DUALSENSE WIRELESS CONTROLLER.jpg" alt="Ps5 Gaming Gamepad" />
+              </div>
+              <h3>PS5 Dualsense Controller</h3>
+              <p class="price"><del>$199.99</del> <span>$129.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Arc raiders Product.jpg" alt="Arc Raiders" />
+              </div>
+              <h3>Arc Raiders</h3>
+              <p class="price"><del>$39.99</del> <span>$35.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/Cod Mw4 Product.jpg" alt="CALL OF DUTY MW4 " />
+              </div>
+              <h3>Call Of Duty: Modern Warfare 4 (2026)</h3>
+              <p class="price"><del>$79.99</del> <span>$49.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+            <div class="product-card">
+              <span class="sale-badge">SALE</span>
+              <div class="product-img">
+                <img src="images/GTA VI Product.jpg" alt="Grand Theft Auto 6" />
+              </div>
+              <h3>GTA VI</h3>
+              <p class="price"><del>$99.99</del> <span>$84.99</span></p>
+              <a href="cart.html" class="add-to-cart">Add to Cart</a>
+            </div>
+
+        </section>
+      </div>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="scroll-top-btn" title="ზევით დაბრუნება">
+              <img src="images/Toloshop Logo.jpg" alt="Toloshop Logo" />
+            </a>
+            <div class="footer-logo-icon">T</div>
+            <span class="footer-logo-text">Toloshop</span>
+          </div>
+
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#">Games</a></li>
+              <li><a href="#">Consoles</a></li>
+              <li><a href="#">Controllers</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Store</h4>
+            <p>15 Shota Rustaveli Ave<br />Tbilisi, 0108, Georgia</p>
+            <p>Mon - Fri: 10am - 8pm</p>
+            <p>Toloshop@Gmail.com</p>
+            <p>+995 11 1 11 11 11</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Policy</h4>
+            <ul>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="footer-bottom">
+          <div class="payment-block">
+            <h4>Payment Methods</h4>
+            <div class="payment-icons">
+              <div class="pay-box">
+                <img src="images/VISA CARD.png" alt="VISA" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Mastercard CARD.jpg" alt="Mastercard" />
+              </div>
+              <div class="pay-box">
+                <img src="images/AMEX CARD.jpg" alt="AMEX" />
+              </div>
+              <div class="pay-box">
+                <img src="images/JCB CARD.jpg" alt="JCB" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DISCOVER CARD.jpg" alt="DISCOVER" />
+              </div>
+              <div class="pay-box">
+                <img src="images/Unionpay CARD.jpg" alt="UnionPay" />
+              </div>
+              <div class="pay-box">
+                <img src="images/DINERS CARD.jpg" alt="Diners" />
+              </div>
+              <div class="pay-box">
+                <img src="images/PAYPAL CARD.jpg" alt="PayPal" />
+              </div>
+            </div>
+          </div>
+
+          <div class="social-block">
+            <h4>Join the Community</h4>
+            <div class="social-icons">
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/FACEBOOK TRANSPARENT.jpg" alt="Facebook" />
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/INSTAGRAM TRANSPARENT.jpg" alt="Instagram" />
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/YOUTUBE TRANSPARENT.jpg" alt="YouTube" />
+              </a>
+              <a
+                href="https://tiktok.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="images/TIKTOK TRANSPARENT.jpg" alt="TikTok" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="ai-chat-widget">
+      <input type="checkbox" id="ai-chat-toggle" class="ai-chat-checkbox" />
+
+      <label for="ai-chat-toggle" class="ai-chat-launcher">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+          <path
+            d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"
+          />
+          <circle cx="8" cy="10" r="1.5" />
+          <circle cx="12" cy="10" r="1.5" />
+          <circle cx="16" cy="10" r="1.5" />
+        </svg>
+      </label>
+
+      <div class="ai-chat-window">
+        <div class="ai-chat-header">
+          <div class="ai-chat-title">
+            <span class="ai-dot"></span>
+            <div>
+              <strong>Toloshop AI Assistant</strong>
+              <small>Online</small>
+            </div>
+          </div>
+          <label for="ai-chat-toggle" class="ai-chat-close" title="Close"
+            >✕</label
+          >
+        </div>
+
+        <div class="ai-chat-body">
+          <div class="ai-chat-time">Today, 19:44</div>
+
+          <div class="ai-msg bot">გამარჯობა! რით შემიძლია დაგეხმარო?</div>
+        </div>
+
+        <form class="ai-chat-footer">
+          <div class="ai-input-row">
+            <input
+              type="text"
+              class="ai-text-input"
+              placeholder="Write your message..."
+              required
+            />
+          </div>
+
+          <div class="ai-chat-tools">
+            <div class="ai-left-tools">
+              <label class="ai-tool-btn" title="Attach file">
+                <input type="file" hidden />
+                📎
+              </label>
+
+              <details class="ai-emoji-picker">
+                <summary class="ai-tool-btn" title="Emojis">😊</summary>
+                <div class="ai-emoji-box">
+                  <span>😀</span><span>😂</span><span>😍</span><span>🎮</span>
+                  <span>🔥</span><span>👍</span><span>💜</span><span>🎉</span>
+                </div>
+              </details>
+            </div>
+
+            <button type="submit" class="ai-send-btn" title="Send">➤</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
